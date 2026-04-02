@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+html {
+  direction: rtl;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Alexandria", sans-serif;
+}
+
+section {
+  background: url(assets/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+}
+
+section .container {
+  width: 100%;
+  max-width: 650px;
+  /* margin: 20px auto; */
+  backdrop-filter: blur(10px);
+  /* width: 650px; */
+  border: 1px solid #d7d7d74e;
+  background-color: #3324224e;
+  border-radius: 10px;
+  margin: 10% 15% 10% 0;
+  color: white;
+  padding: 30px 25px;
+}
+
+section .container .topSection {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #d7d7d74e;
+  margin-bottom: 40px;
+}
+
+section .container .topSection h3 {
+  font-size: 24px;
+}
+
+section .container .topSection .city select {
+  width: 250px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  background-color: #a54f3a;
+  color: white;
+  margin-top: 10px;
+  outline: none;
+  font-size: 22px;
+}
+
+
+section .container .topSection .date {
+  width: 250px;
+}
+
+section .container .topSection .date h3 {
+  font-size: 24px;
+
+}
+
+section .container .topSection .date h4 {
+  font-size: 22px;
+  margin-top: 20px;
+
+}
+
+section .container .prayer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background-color: #c0583e75;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #d7d7d74e;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  section {
+    padding: 20px;
+  }
+
+  section .container {
+    padding: 20px 15px;
+    margin: auto ;
+  }
+
+  section .container .topSection {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  section .container .topSection .city select,
+  section .container .topSection .date {
+    width: 100%;
+  }
+
+  section .container .topSection h3 {
+    font-size: 20px;
+  }
+
+  section .container .topSection .date h4 {
+    font-size: 18px;
+    margin-top: 10px;
+  }
+
+  section .container .prayer {
+    padding: 12px 15px;
+    font-size: 18px;
+  }
+}
+
+
+
+
+/* to small */
+@media (max-width: 400px) {
+  section .container .prayer {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+
+}
+
+
+
+.prayer.active {
+  background-color: #ff3d00;
+  box-shadow: 0 0 15px #ff3d00;
+  transform: scale(1.02);
+}
+
+
+.nextPrayer {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.nextPrayer h2 {
+  font-size: 32px;
+  margin-top: 10px;
+  color: #ffd700;
+}
