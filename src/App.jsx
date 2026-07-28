@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Prayer from "./component/prayer";
+import Prayer from "./component/Prayer";
 
 function App() {
   const [prayerTime, setPrayerTime] = useState({});
